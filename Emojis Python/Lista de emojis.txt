@@ -1,0 +1,105 @@
+--- Aliases de Emoji Populares e Expandidos ---
+-- Use o formato :alias_do_emoji: no seu programa --
+
+:smile:
+:joy:
+:heart:
+:fire:
+:star:
+:rocket:
+:snake:
+:sun:
+:cloud:
+:rainbow:
+
+# Gestos e Pessoas
+:thumbsup:
+:thumbsdown:
+:clap:
+:pray:
+:ok_hand:
+:wave:
+:man_shrugging:
+:woman_shrugging:
+:face_with_raised_eyebrow:
+:thinking_face:
+:partying_face:
+:screaming:
+
+# Fantasia e Diversão
+:ghost:
+:poop:
+:alien:
+:skull:
+:clown_face:
+:tada:
+:balloon:
+:gift:
+:game_die:
+
+# Comida e Bebida
+:pizza:
+:taco:
+:beer:
+:wine_glass:
+:hamburger:
+:fries:
+:doughnut:
+:cake:
+:coffee:
+:sushi:
+:apple:
+:broccoli:
+:hot_beverage:
+
+# Animais
+:cat:
+:dog:
+:panda_face:
+:lion:
+:unicorn:
+:monkey:
+:frog:
+:whale:
+:octopus:
+:bird:
+
+# Objetos e Símbolos
+:money_bag:
+:gem:
+:check_mark:
+:x:
+:exclamation:
+:question:
+:heavy_plus_sign:
+:heavy_minus_sign:
+:zap:
+:robot:
+:computer:
+:iphone:
+:calendar:
+:clock:
+:house:
+:key:
+:lock:
+:bulb:
+
+# Transporte e Viagem
+:car:
+:bus:
+:airplane:
+:ship:
+:globe_showing_americas:
+:motorcycle:
+:bicycle:
+
+# Natureza
+:sparkles:
+:four_leaf_clover:
+:rose:
+:hibiscus:
+:deciduous_tree:
+:cactus:
+:droplet:
+:ocean:
+:beach_with_umbrella:
